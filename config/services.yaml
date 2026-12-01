@@ -1,0 +1,12 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    EasyWeek\ContaoBookingBundle\:
+        resource: ../src/
+        exclude:
+            - ../src/ContaoManager/
+            - ../src/EasyWeekBookingBundle.php
+            - ../src/Booking/BookingLink.php
+            - ../src/Booking/WidgetSettings.php

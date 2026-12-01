@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/default.php" source-language="en">
+    <body>
+      <trans-unit id="CTE.easyweek_booking.0">
+        <source>EasyWeek booking form</source>
+      </trans-unit>
+      <trans-unit id="CTE.easyweek_booking.1">
+        <source>The EasyWeek booking form inside the page, as a full booking page or as a link that opens it.</source>
+      </trans-unit>
+      <trans-unit id="ERR.easyweekBookingUrl">
+        <source>The booking link must start with https://, for example https://booking.easyweek.io/your-company.</source>
+      </trans-unit>
+      <trans-unit id="ERR.easyweekBookingText">
+        <source>Enter the button text, for example Book now.</source>
+      </trans-unit>
+      <trans-unit id="ERR.easyweekBookingColor">
+        <source>Enter a hex colour such as #58B44B, or leave the field empty.</source>
+      </trans-unit>
+      <trans-unit id="MSC.easyweekBookingNotice">
+        <source>EasyWeek Booking: set your booking link in the website root or in the content element itself.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

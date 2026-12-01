@@ -1,0 +1,19 @@
+{% extends '@Contao/content_element/_base.html.twig' %}
+{% trans_default_domain 'contao_tl_content' %}
+
+{# Plain style attributes: a CSP hash here would switch off 'unsafe-inline', which the widget's own styles need. #}
+{% block content %}
+    {% if easyweek_booking.notice %}
+        <p class="easyweek-booking-notice">{{ 'MSC.easyweekBookingNotice'|trans({}, 'contao_default') }}</p>
+    {% elseif as_editor_view %}
+        {% block editor_view %}
+            <p>{{ ('tl_content.easyweekBookingType.' ~ easyweek_booking.type)|trans }}: {{ easyweek_booking.url ?: 'tl_content.easyweekBookingRootLink'|trans }}</p>
+        {% endblock %}
+    {% elseif easyweek_booking.type == 'button' %}
+        <a href="{{ easyweek_booking.url }}" class="{{ easyweek_booking.link_class }}">{{ easyweek_booking.text }}</a>
+    {% elseif easyweek_booking.type == 'page' %}
+        <iframe src="{{ easyweek_booking.url }}" title="{{ easyweek_booking.title }}" style="border: 0; display: block; width: 100%; height: 100vh; height: -webkit-fill-available; height: 100dvh;" frameborder="0" referrerpolicy="origin"></iframe>
+    {% else %}
+        <iframe src="{{ easyweek_booking.url }}" title="{{ easyweek_booking.title }}" style="border: 0; max-width: 100%;" frameborder="0" referrerpolicy="origin" width="{{ easyweek_booking.width }}" height="{{ easyweek_booking.height }}"></iframe>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,64 @@
+{
+    "name": "easyweek/contao-booking-bundle",
+    "description": "EasyWeek online booking for Contao: a floating Book now button on every page and a content element with the booking form.",
+    "type": "contao-bundle",
+    "keywords": [
+        "contao",
+        "booking",
+        "appointments",
+        "online booking",
+        "scheduling",
+        "booking widget",
+        "easyweek",
+        "terminbuchung"
+    ],
+    "homepage": "https://easyweek.io/business",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "EasyWeek",
+            "homepage": "https://easyweek.io/business"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/easyweek/contao-booking-bundle/issues",
+        "source": "https://github.com/easyweek/contao-booking-bundle",
+        "docs": "https://github.com/easyweek/contao-booking-bundle#readme"
+    },
+    "require": {
+        "php": "^8.2",
+        "contao/core-bundle": "^5.7 || ^6.0",
+        "symfony/config": "^7.4 || ^8.0",
+        "symfony/dependency-injection": "^7.4 || ^8.0",
+        "symfony/http-kernel": "^7.4 || ^8.0"
+    },
+    "require-dev": {
+        "contao/easy-coding-standard": "^8.0",
+        "contao/manager-plugin": "^2.13",
+        "phpunit/phpunit": "^11.5"
+    },
+    "conflict": {
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EasyWeek\\ContaoBookingBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EasyWeek\\ContaoBookingBundle\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "contao-manager-plugin": "EasyWeek\\ContaoBookingBundle\\ContaoManager\\Plugin"
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": true,
+            "contao/manager-plugin": true,
+            "php-http/discovery": true,
+            "dealerdirect/phpcodesniffer-composer-installer": false
+        }
+    }
+}

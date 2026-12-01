@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/de/tl_content.php" source-language="en" target-language="de">
+    <body>
+      <trans-unit id="tl_content.easyweek_booking_legend">
+        <source>EasyWeek Booking</source>
+        <target>EasyWeek Booking</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingType.0">
+        <source>Show as</source>
+        <target>Anzeigen als</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingType.1">
+        <source>How the booking form appears on this page.</source>
+        <target>Wie das Buchungsformular auf dieser Seite erscheint.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingType.embed">
+        <source>Booking form inside the page</source>
+        <target>Buchungsformular in der Seite</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingType.page">
+        <source>Booking form over the full height of the screen</source>
+        <target>Buchungsformular über die volle Bildschirmhöhe</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingType.button">
+        <source>Link that opens the booking form</source>
+        <target>Link, der das Buchungsformular öffnet</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingLink.0">
+        <source>Booking link</source>
+        <target>Buchungslink</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingLink.1">
+        <source>Optional: a link to a location, a service or a specialist. Leave it empty to use the booking link of the website root.</source>
+        <target>Optional: ein Link zu einem Standort, einer Leistung oder einem Mitarbeiter. Leer lassen, um den Buchungslink des Startpunkts der Website zu verwenden.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingWidth.0">
+        <source>Width</source>
+        <target>Breite</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingWidth.1">
+        <source>Width of the booking form in pixels.</source>
+        <target>Breite des Buchungsformulars in Pixeln.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingHeight.0">
+        <source>Height</source>
+        <target>Höhe</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingHeight.1">
+        <source>Height of the booking form in pixels.</source>
+        <target>Höhe des Buchungsformulars in Pixeln.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingText.0">
+        <source>Link text</source>
+        <target>Linktext</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingText.1">
+        <source>The text of the link, for example Book now.</source>
+        <target>Der Text des Links, zum Beispiel Jetzt buchen.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingTitle.0">
+        <source>Frame title</source>
+        <target>Titel des Rahmens</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingTitle.1">
+        <source>Read out by screen readers, for example Online booking.</source>
+        <target>Wird von Screenreadern vorgelesen, zum Beispiel Online-Buchung.</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingTextDefault">
+        <source>Book now</source>
+        <target>Jetzt buchen</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingTitleDefault">
+        <source>Online booking</source>
+        <target>Online-Buchung</target>
+      </trans-unit>
+      <trans-unit id="tl_content.easyweekBookingRootLink">
+        <source>the booking link of the website root</source>
+        <target>der Buchungslink des Startpunkts der Website</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

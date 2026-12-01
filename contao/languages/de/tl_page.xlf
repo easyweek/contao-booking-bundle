@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/de/tl_page.php" source-language="en" target-language="de">
+    <body>
+      <trans-unit id="tl_page.easyweek_booking_legend">
+        <source>EasyWeek Booking</source>
+        <target>EasyWeek Booking</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingUrl.0">
+        <source>Booking link</source>
+        <target>Buchungslink</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingUrl.1">
+        <source>Copy your booking link from your EasyWeek account: Integrations and Apps › Booking Widget (my.easyweek.io/apps/widget). Example: https://booking.easyweek.io/your-company. Leave it empty to switch the widget off on this website.</source>
+        <target>Kopieren Sie Ihren Buchungslink aus Ihrem EasyWeek-Konto: Integrationen und Apps › Buchungs-Widget (my.easyweek.io/apps/widget). Beispiel: https://booking.easyweek.io/your-company. Leer lassen, um das Widget auf dieser Website auszuschalten.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingFloating.0">
+        <source>Floating button</source>
+        <target>Schwebender Button</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingFloating.1">
+        <source>Show the booking button in the corner of every page.</source>
+        <target>Den Buchungsbutton in der Ecke jeder Seite anzeigen.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingText.0">
+        <source>Button text</source>
+        <target>Button-Text</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingText.1">
+        <source>The label of the button, for example Book now.</source>
+        <target>Die Beschriftung des Buttons, zum Beispiel Jetzt buchen.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingShowText.0">
+        <source>Show the text next to the icon</source>
+        <target>Text neben dem Symbol anzeigen</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingShowText.1">
+        <source>Off shows the round icon only.</source>
+        <target>Ausgeschaltet zeigt nur das runde Symbol.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingPosition.0">
+        <source>Button position</source>
+        <target>Position des Buttons</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingPosition.1">
+        <source>The corner of the page where the button stands.</source>
+        <target>Die Ecke der Seite, in der der Button steht.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingPosition.right">
+        <source>Bottom right</source>
+        <target>Unten rechts</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingPosition.left">
+        <source>Bottom left</source>
+        <target>Unten links</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingBackground.0">
+        <source>Button colour</source>
+        <target>Button-Farbe</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingBackground.1">
+        <source>A hex colour such as #58B44B. Leave it empty for the EasyWeek green.</source>
+        <target>Eine Hex-Farbe wie #58B44B. Leer lassen für das EasyWeek-Grün.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.easyweekBookingTextDefault">
+        <source>Book now</source>
+        <target>Jetzt buchen</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
